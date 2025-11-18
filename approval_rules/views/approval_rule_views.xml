@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="approval_rule_view_form" model="ir.ui.view">
+        <field name="name">approval.rule.view.form</field>
+        <field name="model">approval.rule</field>
+        <field name="arch" type="xml">
+            <form string="Approval Rule">
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="level"/>
+                        <field name="minimum_amount"/>
+                        <field name="approver_group_id" context="{'default_category_id': %(purchase.group_purchase_user)d}"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="approval_rule_view_tree" model="ir.ui.view">
+        <field name="name">approval.rule.view.tree</field>
+        <field name="model">approval.rule</field>
+        <field name="arch" type="xml">
+            <tree string="Approval Rules" editable="bottom">
+                <field name="level"/>
+                <field name="name"/>
+                <field name="minimum_amount"/>
+                <field name="approver_group_id"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="approval_rule_action" model="ir.actions.act_window">
+        <field name="name">Approval Rules</field>
+        <field name="res_model">approval.rule</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+    <menuitem
+        id="menu_approval_rules"
+        name="Approval Rules"
+        parent="purchase.menu_purchase_config"
+        action="approval_rule_action"
+        sequence="10"/>
+
+</odoo>

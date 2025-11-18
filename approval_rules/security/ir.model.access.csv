@@ -1,0 +1,10 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_approval_rule_user,approval.rule.user,model_approval_rule,base.group_user,1,0,0,0
+access_approval_rule_manager,approval.rule.manager,model_approval_rule,purchase.group_purchase_manager,1,1,1,1
+access_po_approval_line_user,po.approval.line.user,model_purchase_order_approval_line,base.group_user,1,1,1,0
+access_po_approval_line_manager,po.approval.line.manager,model_purchase_order_approval_line,purchase.group_purchase_manager,1,1,1,1
+access_bill_approval_rule_user,bill.approval.rule.user,model_bill_approval_rule,base.group_user,1,0,0,0
+access_bill_approval_rule_manager,bill.approval.rule.manager,model_bill_approval_rule,account.group_account_manager,1,1,1,1
+access_am_approval_line_user,am.approval.line.user,model_account_move_approval_line,base.group_user,1,1,1,0
+access_am_approval_line_manager,am.approval.line.manager,model_account_move_approval_line,account.group_account_manager,1,1,1,1
+access_res_users_self,access.res.users.self,base.model_res_users,base.group_user,1,1,0,0
